@@ -23,8 +23,16 @@
    - Create one of each type, write them to the console and test in node.js
 
 ### Exercise 2 - Modules and loaders
-1. `npm install bower --save-dev`
-2. `bower install requirejs --save`
+1. Install bower as a development dependency for node
+   ```
+   npm init
+   npm install bower --save-dev
+   ```
+2. Install require.js as a dependency for our webpages
+   ```
+   bower init
+   bower install requirejs --save
+   ```
 3. Refactor the scripts and index.html to use require.js to register modules and load dependencies
 
 ### Exercise 3 - Use bower to retrieve an external library
