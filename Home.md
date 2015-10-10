@@ -3,6 +3,8 @@
 ### Scenario
 Users can add POIs to a database, and other users can add comments on places
 
+[[Prerequisites]]
+
 ## Exercises
 1. [[Introduction to Web Development]]
 2. [[Javascript]]
