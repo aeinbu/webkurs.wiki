@@ -3,16 +3,13 @@
 1. Install git-cmd and node.js
 2. Create ctor for Place
    - Properties:
-     - id
      - title
      - geographical coordinates (lat/lon)
-     - ??? entity type
    - Methods:
      - override the toString method
    - Create a Location, write it to the console and test in node.js
 3. Create ctor for Home, Sight, Shop.
    - They should be subtypes of Place
-   - ??? They should override the entity type (type="home|business|shop")
    - Additional properties for Home:
      - who lives here
    - Additional properties for Business:
@@ -35,4 +32,7 @@ bower install requirejs --save
 3. Refactor the scripts and index.html to use require.js to register modules and load dependencies
 
 ### Exercise 3 - Use bower to retrieve an external library
-1. Use Magellan.js to show formatted lattitude and longitude in Place's toString();
+1. Use Magellan.js to show formatted latitude and longitude in Place's toString();
+```
+bower install magellan-coords --save
+```
