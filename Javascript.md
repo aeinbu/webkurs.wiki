@@ -25,8 +25,7 @@
 ### Exercise 2 - Modules and loaders
 1. Install bower as a development dependency for node
 ```
-npm init
-npm install bower --save-dev
+npm install bower --g
 ```
 2. Install require.js as a dependency for our webpages
 ```
@@ -36,4 +35,4 @@ bower install requirejs --save
 3. Refactor the scripts and index.html to use require.js to register modules and load dependencies
 
 ### Exercise 3 - Use bower to retrieve an external library
-1. Use Magellan.js to format our lat and lon
+1. Use Magellan.js to show formatted lattitude and longitude in Place's toString();
