@@ -6,13 +6,13 @@
      - id
      - title
      - geographical coordinates (lat/lon)
-     - entity type
+     - ??? entity type
    - Methods:
      - override the toString method
    - Create a Location, write it to the console and test in node.js
 3. Create ctor for Home, Sight, Shop.
    - They should be subtypes of Place
-   - They should override the entity type (type="home|business|shop")
+   - ??? They should override the entity type (type="home|business|shop")
    - Additional properties for Home:
      - who lives here
    - Additional properties for Business:
