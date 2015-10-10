@@ -20,11 +20,11 @@
    - Create one of each type, write them to the console and test in node.js
 
 ### Exercise 2 - Modules and loaders
-1. Install bower as a development dependency for node
+1. Install bower globally on your computer
 ```
 npm install bower --g
 ```
-2. Install require.js as a dependency for our webpages
+2. Install require.js as a dependency in our project
 ```
 bower init
 bower install requirejs --save
