@@ -23,9 +23,9 @@
    - Create one of each type, write them to the console and test in node.js
 
 ### Exercise 2 - Modules and loaders
-1. npm install bower --save-dev
-2. ??? Implement a module loader - require.js?
-??? Can this be tested in node.js, or do we need to set up a webpage to test this?
+1. `npm install bower --save-dev`
+2. `bower install requirejs --save`
+3. Refactor the scripts and index.html to use require.js to register modules and load dependencies
 
 ### Exercise 3 - Use bower to retrieve an external library
 1. Magellan.js?
