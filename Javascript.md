@@ -20,6 +20,7 @@
 - Create one of each type, write them to the console and test in node.js
 
 ## Exercise 2 - Modules and loaders
+### Install bower
 - Install bower globally on your computer
 ```
 npm install bower --g
