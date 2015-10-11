@@ -2,7 +2,7 @@
 ## Exercise 1 - Types
 ### Create a type for Place
 
-|type name|properties|
+|Type Name|Properties|
 |---------|----------|
 |Place    |title, latitude and longitude|
 
@@ -11,7 +11,7 @@
 
 ### Create types for Home, Sight, Shop. (They should be subtypes of Place)
 
-|type name|additional properties|
+|Type Name|Additional Properties|
 |---------|----------|
 |Home     |whoLivesHere|
 |Business | |
