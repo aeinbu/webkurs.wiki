@@ -6,12 +6,11 @@
      - Home (inherits Place)
      - Business (inherits Place)
      - Shop (inherits Place)
-2. Create the DbContext subclass
-   - DbSet<Place> Places
-3. Use the migrations framework to setup the database
-   - When we don't specify the connection string, the follwing defaults are used:
+2. Create the DbContext subclass and expose the Places table
+3. Use EF migrations framework to setup the database
+   - When we don't specify the connection string, the following defaults are used:
      - server: (localdb)
-     - database: namespace.dbcontext-subclass
+     - database: _our-namespace_._our-dbcontext-subclass_
 
 ### Exercise 2
 1. Create the Place WebAPI controller
@@ -23,7 +22,7 @@
      - ??? edit
 2. Test in browser by navigating to `/api/places`
 3. Bonus: test adding a Place with fiddler
-   - Compose a POST to `/api/places` with `Content-Type: application/json` and the following payload:
+   - Insert a row in the database by issuing a POST request to `/api/places` with `Content-Type: application/json` and the following payload:
 ```
 {
     "$type": "OneCircleWeb.DAL.Home, 1CircleWeb",
