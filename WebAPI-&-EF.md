@@ -21,6 +21,15 @@
      - add place
      - delete
      - ??? edit
-2. Test in browser by navigating to ...???
+2. Test in browser by navigating to `/api/places`
 3. Bonus: test adding a Place with fiddler
-   - Payload: {type: "home", lattitude: 59.917290, longitude: 10.727012, title: "Slottet", whoLivesHere: "Harald and Sonja"}
+   - Compose a POST to `/api/places` with `Content-Type: application/json` and the following payload:
+```
+{
+    "$type": "OneCircleWeb.DAL.Home, 1CircleWeb",
+    lattitude: 59.917290,
+    longitude: 10.727012,
+    title: "Slottet",
+    whoLivesHere: "Harald and Sonja"
+}
+```
