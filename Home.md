@@ -9,10 +9,11 @@ Users can add POIs to a database, and other users can add comments on places
 1. [[Introduction to Web Development]]
 2. [[Javascript]]
 3. [[WebAPI & EF]]
-4. [[CSS]]
-5. [[Databinding]]
-6. [[Routing]]
-7. [[SignalR]]
+4. [[jQuery & AJAX]]
+5. [[CSS]]
+6. [[Databinding]]
+7. [[Routing]]
+8. [[SignalR]]
 
 ## Demos
 1. DEMO (after 4???): Deploy to a remote webserver
