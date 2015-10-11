@@ -18,10 +18,12 @@ bower install jquery --save
 
 ## Exercise 3 - Events
 ### User interaction
-1. Add two buttons to index.html
-   - Fetch all places button
-   - Register new place button 
-2. Add an event listener for each button's click event
-   - Fetch all places button -> load places with the AJAX request from Exercise 1
-   - Register new place button -> alert("Sorry, I can't do that yet!");
-3. Test in browser by navigating to `/index.html` and click the buttons???
+- Add two buttons to index.html
+- Add an event listener for each button's click event
+
+|Button|Action|
+|------|------|
+|Fetch all places|Load places with the AJAX request|
+|Register new place|`alert("Sorry, I can't do that yet!");`|
+
+- Test in browser by navigating to `/index.html` and click the buttons???
