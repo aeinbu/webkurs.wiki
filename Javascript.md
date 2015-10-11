@@ -25,7 +25,7 @@
 ```
 npm install bower --g
 ```
-- Install require.js as a dependency in our project
+### Install require.js as a dependency in our project
 ```
 bower init
 bower install requirejs --save
