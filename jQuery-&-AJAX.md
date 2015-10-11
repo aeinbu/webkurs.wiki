@@ -7,7 +7,7 @@ bower install jquery --save
 - ??? special instructions for using jQuery with require.js?
 
 ### Retrieve a list of all places from the server
-- Use an out-of-band request using `$.ajax(...)`. (The URL is `/api/places`)
+- Use an out-of-band request using `$.ajax(...)`. (The URL path is `/api/places`)
 - Write out the results to the console
 - Test in a browser, and see the results in the console window
 
