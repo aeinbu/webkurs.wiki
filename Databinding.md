@@ -1,11 +1,18 @@
 # Databinding
 ## Exercise 1 - data binding
 ### List all places with databindind
-- Show all places in a html table
-- Add one button pr. place. When clicking the button: `alert("Not implemented yet");`
+- Show all places together with a button for each one in a html table, like this
+
+|Title|Latitude|Longitude||
+|-----|--------|---------|---|
+|...  |...     |...      |__details-button__|
+|...  |...     |...      |__details-button__|
+
+- When clicking the button, show an `alert("Nothing to see here. Move on...")`
 
 ### Show details for one place
-- When clicking a place, show the details for the selected place
+- Implement the details button. When the button is clicked, show the details for the selected place
+- BONUS: Show either the list, or details view. Not both at the same time.
 
 ## Exercise 2 - components
 ### ???
