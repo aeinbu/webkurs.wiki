@@ -20,6 +20,14 @@
 ## Exercise 2 - components
 ### Create components for the page
 
+|Component|
+|---------|
+|List of all places|
+|Details for a place|
+|Create a new place|
+
+??? BONUS: load template dynamically
+
 - Create components, and data-bind="component: currentComponent" binding to swap out DOM elements. (Changing pages)
 - &lt;form&gt; for editing
 - POST to server with $.ajax(...)
