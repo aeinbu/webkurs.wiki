@@ -12,7 +12,10 @@
 
 ### Show details for one place
 - Implement the details button. When the button is clicked, show the details for the selected place
-- BONUS: Show either the list, or details view. Not both at the same time.
+
+### BONUS: Switching views
+- Show either the list, or details view. Not both at the same time.
+
 
 ## Exercise 2 - components
 ### ???
