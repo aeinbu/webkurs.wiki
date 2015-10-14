@@ -13,7 +13,7 @@
 ### Show details for one place
 - Implement the details button. When the button is clicked, show the details for the selected place
 
-### BONUS: Switching views
+### BONUS: Showing and hiding elements
 - Show either the list, or details view. Not both at the same time.
 - Avoid showing content in a "half-drawed" state before it is databound. (This is also referred to as FOUC - Flash Of Unrendered Content)
 
