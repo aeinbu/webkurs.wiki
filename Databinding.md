@@ -1,8 +1,8 @@
 # Databinding
 ## Exercise 1 - data binding
-### ???
-- List all places
-- When clicking a place, go to details for that place
+### List all places with databindind
+- Show all places in a table
+- When clicking a place, show the details for the selected place
 
 ## Exercise 2 - components
 ### ???
