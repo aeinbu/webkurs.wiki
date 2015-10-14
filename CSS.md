@@ -6,3 +6,6 @@
 - html + css for a table of places
 - html + css for showing information for a place
 - html + css for label and input elements
+
+- ??? responsive design
+- custom font
