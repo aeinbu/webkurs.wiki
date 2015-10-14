@@ -1,7 +1,7 @@
 # Databinding
 ## Exercise 1 - data binding
 ### List all places with databindind
-- Show all places together with a button for each one in a html table, like this
+- Show all places together with a button for each one in a html table, like this:
 
 |Title|Latitude|Longitude||
 |-----|--------|---------|---|
@@ -18,7 +18,8 @@
 - Avoid showing content in a "half-drawed" state before it is databound. (This is also referred to as FOUC - Flash Of Unrendered Content)
 
 ## Exercise 2 - components
-### ???
+### Create components for the page
+
 - Create components, and data-bind="component: currentComponent" binding to swap out DOM elements. (Changing pages)
 - &lt;form&gt; for editing
 - POST to server with $.ajax(...)
