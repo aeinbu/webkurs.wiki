@@ -15,7 +15,7 @@
 
 ### BONUS: Switching views
 - Show either the list, or details view. Not both at the same time.
-
+- Avoid showing content in a "half-drawed" state before it is databound. (This is also referred to as FOUC - Flash Of Unrendered Content)
 
 ## Exercise 2 - components
 ### ???
