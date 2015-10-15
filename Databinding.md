@@ -18,22 +18,21 @@
 - Show a wait-spinner instead. (You can get a free one from http://ajaxload.info)
 - __Tip:__ You can "slow down" the WebAPI backend of our application by using `Thread.Sleep(1000)`
 
-## Exercise 2 - components
+## Exercise 2 - templates and components
 ### Showing and hiding elements
-- Create components for each of the three "views" that will make up our application. Keep the HTML for each of the components in index.html for now.
+- Create templates for each of the three "views" that will make up our application. Move the corresponing HTML into their respective templates.
 
-|View (or component)|
+|View (or template) |
 |-------------------|
 |List of all places |
 |Details for a place|
 |Add a new place    |
 
 - Change the page to only show one of the three components at any time, allowing the user to navigate back and forth between the views.
-- __Tip:__ You can use databinding to select a component by name, as well as pass parameters to it, like this: `data-bind="component: ..., params: { ... }"`
 
-### BONUS: load template dynamically
+### BONUS: Load template dynamically
 - Make each component a separate module and file.
-- Make each template a separate html file, and load dynamically.
+- Make each template a separate html file, and load it dynamically.
 - The following script will add the ability to load templates from OOB calls to Knockout.js. To use this script, you'll need to turn it into a module, and resolve it's dependencies on jQuery (`$`) and knockout (`ko`)
 
 ```javascript
@@ -54,3 +53,4 @@ var templateFromUrlLoader = {
 // Register it
 ko.components.loaders.unshift(templateFromUrlLoader);
 ```
+- __Tip:__ You can use databinding to select a component by name, as well as pass parameters to it, like this: `data-bind="component: ..., params: { ... }"`
