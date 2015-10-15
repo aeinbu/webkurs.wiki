@@ -28,9 +28,13 @@
 |Details for a place|
 |Add a new place    |
 
-- Change the page to only show one of the three components at any time, allowing the user to navigate back and forth between the views.
+- Change the page to only show one of these views at any time, give the user a way to navigate back and forth between the views. (A back button etc.)
 
 ### BONUS: Load template dynamically
-- Make each component a separate module and file.
+- Refactor from using templates to using components instead.
 - Make each template a separate html file, and load them dynamically as needed. (See knockout.js' documentation for how we can use require.js for this)
+- You can still share one viewmodel between all the components.
 - __Tip:__ You can use databinding to select a component by name, as well as pass parameters to it, like this: `data-bind="component: ..., params: { ... }"`
+
+### BONUS: Refactor components
+- Make each component a separate module and file.
