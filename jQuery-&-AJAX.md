@@ -1,5 +1,5 @@
 # jQuery & AJAX
-## Exercise 1 - out of band requests
+## Exercise 1 - Out of band requests
 ### Install jQuery
 ```
 bower install jquery --save
