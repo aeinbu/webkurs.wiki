@@ -32,25 +32,5 @@
 
 ### BONUS: Load template dynamically
 - Make each component a separate module and file.
-- Make each template a separate html file, and load it dynamically.
-- The following script will add the ability to load templates from OOB calls to Knockout.js. To use this script, you'll need to turn it into a module, and resolve it's dependencies on jQuery (`$`) and knockout (`ko`)
-
-```javascript
-var templateFromUrlLoader = {
-    loadTemplate(name, templateConfig, callback) {
-        if (templateConfig.fromUrl) {
-            var fullUrl = templateConfig.fromUrl;
-            $.get(fullUrl, markupString => {
-                ko.components.defaultLoader.loadTemplate(name, markupString, callback);
-            });
-        } else {
-            // Unrecognized config format. Let another loader handle it.
-            callback(null);
-        }
-    }
-};
- 
-// Register it
-ko.components.loaders.unshift(templateFromUrlLoader);
-```
+- Make each template a separate html file, and load them dynamically as needed. (See knockout.js' documentation for how we can use require.js for this)
 - __Tip:__ You can use databinding to select a component by name, as well as pass parameters to it, like this: `data-bind="component: ..., params: { ... }"`
