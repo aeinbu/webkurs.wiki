@@ -29,7 +29,7 @@
 |Add a new place    |
 
 - Change the page to only show one of the three components at any time, allowing the user to navigate back and forth between the views.
-- __Tip:__ You can use databinding to select a component by name, as well as pass parameters to it. (`data-bind="component: ..., params: { ... }") 
+- __Tip:__ You can use databinding to select a component by name, as well as pass parameters to it, like this: `data-bind="component: ..., params: { ... }"`
 
 ### BONUS: load template dynamically
 - The following script will add the ability to load templates from OOB calls to Knockout.js. To use it, you'll need to turn it into a module, and resolve it's dependencies on jQuery (`$`) and knockout (`ko`)
