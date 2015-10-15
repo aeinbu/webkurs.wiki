@@ -16,6 +16,7 @@
 ### BONUS: Show a spinner while waiting for page to load
 - Avoid showing content in a "half-drawed" state before it is databound. (This is also referred to as FOUC - Flash Of Unrendered Content)
 - Show a wait-spinner instead. (You can get a free one from http://ajaxload.info)
+- _Tip:_ You can "slow down" the WebAPI backend of our application by using `Thread.Sleep(1000)`
 
 ## Exercise 2 - components
 ### Showing and hiding elements
