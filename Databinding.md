@@ -36,5 +36,3 @@
 - You can still share one viewmodel between all the components.
 - __Tip:__ You can use databinding to select a component by name, as well as pass parameters to it, like this: `data-bind="component: ..., params: { ... }"`
 
-### BONUS: Refactor components
-- Make each component a separate module and file.
