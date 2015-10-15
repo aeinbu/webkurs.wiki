@@ -13,21 +13,41 @@
 ### Show details for one place
 - Implement the details button. When the button is clicked, show the details for the selected place
 
-### BONUS: Showing and hiding elements
-- Show either the list, or details view. Not both at the same time.
+### BONUS: Show a spinner while waiting for page to load
 - Avoid showing content in a "half-drawed" state before it is databound. (This is also referred to as FOUC - Flash Of Unrendered Content)
+- Show a wait-spinner instead. (You can get a free one from http://ajaxload.info)
 
 ## Exercise 2 - components
-### Create components for the page
+### Showing and hiding elements
+- Create components for each of the three "views" that will make up our application. Keep the HTML for each of the components in index.html for now.
 
-|Component|
-|---------|
-|List of all places|
+|View (or component)|
+|-------------------|
+|List of all places |
 |Details for a place|
-|Create a new place|
+|Add a new place    |
 
-??? BONUS: load template dynamically
+- Change the page to only show one of the three components at any time, allowing the user to navigate back and forth between the views.
+- _Tip:_ You can use databinding to select a component by name, as well as pass parameters to it. (`data-bind="component: ..., params: { ... }") 
 
-- Create components, and data-bind="component: currentComponent" binding to swap out DOM elements. (Changing pages)
-- &lt;form&gt; for editing
-- POST to server with $.ajax(...)
+### BONUS: load template dynamically
+- The following script will add the ability to load templates from OOB calls to Knockout.js. To use it, you'll need to turn it into a module, and resolve it's dependencies on jQuery (`$`) and knockout (`ko`)
+
+```javascript
+var templateFromUrlLoader = {
+    loadTemplate(name, templateConfig, callback) {
+        if (templateConfig.fromUrl) {
+            var fullUrl = templateConfig.fromUrl;
+            $.get(fullUrl, markupString => {
+                ko.components.defaultLoader.loadTemplate(name, markupString, callback);
+            });
+        } else {
+            // Unrecognized config format. Let another loader handle it.
+            callback(null);
+        }
+    }
+};
+ 
+// Register it
+ko.components.loaders.unshift(templateFromUrlLoader);
+```
