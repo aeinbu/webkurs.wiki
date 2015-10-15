@@ -16,7 +16,7 @@
 ### BONUS: Show a spinner while waiting for page to load
 - Avoid showing content in a "half-drawed" state before it is databound. (This is also referred to as FOUC - Flash Of Unrendered Content)
 - Show a wait-spinner instead. (You can get a free one from http://ajaxload.info)
-- _Tip:_ You can "slow down" the WebAPI backend of our application by using `Thread.Sleep(1000)`
+- __Tip:__ You can "slow down" the WebAPI backend of our application by using `Thread.Sleep(1000)`
 
 ## Exercise 2 - components
 ### Showing and hiding elements
@@ -29,7 +29,7 @@
 |Add a new place    |
 
 - Change the page to only show one of the three components at any time, allowing the user to navigate back and forth between the views.
-- _Tip:_ You can use databinding to select a component by name, as well as pass parameters to it. (`data-bind="component: ..., params: { ... }") 
+- __Tip:__ You can use databinding to select a component by name, as well as pass parameters to it. (`data-bind="component: ..., params: { ... }") 
 
 ### BONUS: load template dynamically
 - The following script will add the ability to load templates from OOB calls to Knockout.js. To use it, you'll need to turn it into a module, and resolve it's dependencies on jQuery (`$`) and knockout (`ko`)
