@@ -23,4 +23,5 @@ bower install q#~1.4 --save
 ### BONUS: Refactor the clientside code
 - Evolve your clientside architecture in such a way that it is very easy to:
   - add new components
+  - automatically require the files needed for the components
   - set up a route leading to that component
