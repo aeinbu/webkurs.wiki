@@ -5,6 +5,5 @@
 - Create a new C# Web Application, targeting .NET4.6
   - Our application's name is OneCircleWeb
 - Select the Empty template, and check MVC and Web API
-- Create the first page in our app
-  - index.html
+- Create the `index.html` page
   - Make a header, stating the name of our application
