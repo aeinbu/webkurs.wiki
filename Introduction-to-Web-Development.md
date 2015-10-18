@@ -12,5 +12,5 @@
   - You'll find it under Tools>Extensions and updates...
 - Install node.js from https://nodejs.org/
 - Install the git command line from https://git-scm.com/downloads
-  - Select the option "Use Windows command prompt", use defaults for everything else.
+  - Select the option "Use Windows command prompt", and use defaults for everything else.
 - Install Fiddler from http://www.telerik.com/download/fiddler
