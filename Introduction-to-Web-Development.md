@@ -14,3 +14,4 @@
 - Install the git command line from https://git-scm.com/downloads
   - Select the option "Use Windows command prompt", and use defaults for everything else.
 - Install Fiddler from http://www.telerik.com/download/fiddler
+- Install Chrome and Firefox
