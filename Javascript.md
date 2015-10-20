@@ -23,7 +23,7 @@
 ### Install bower
 - Install bower globally on your computer
 ```
-npm install bower --g
+npm install bower -g
 ```
 ### Install require.js as a dependency in our project
 ```
@@ -37,3 +37,4 @@ bower install requirejs --save
 ```
 bower install magellan-coords --save
 ```
+Documentation for magellan.js can be found here: http://dbarbalato.github.io/magellan/
