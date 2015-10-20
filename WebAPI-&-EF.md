@@ -37,9 +37,9 @@
 ```
 {
     "$type": "OneCircleWeb.DAL.Home, 1CircleWeb",
-    lattitude: 59.917290,
-    longitude: 10.727012,
-    title: "Slottet",
-    whoLivesHere: "Harald and Sonja"
+    "lattitude": 59.917290,
+    "longitude": 10.727012,
+    "title": "Slottet",
+    "whoLivesHere": "Harald and Sonja"
 }
 ```
