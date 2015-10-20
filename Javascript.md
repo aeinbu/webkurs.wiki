@@ -32,7 +32,7 @@ bower install requirejs --save
 ```
 - Refactor the scripts and index.html to use require.js to register modules and load dependencies
 
-### Exercise 3 - Use bower to retrieve an external library, and load it as a dependency
+### Use bower to retrieve an external library, and load it as a dependency
 - Use Magellan.js to show formatted latitude and longitude in Place's toString();
 ```
 bower install magellan-coords --save
