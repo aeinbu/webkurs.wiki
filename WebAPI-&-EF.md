@@ -22,13 +22,13 @@
 ### Create the Place WebAPI controller with methods for the following:
 
 - Configure WebAPI to use camelCasing and typename handling:
-`
+```
 // In App_Start/WebApiConfig.cs
 var settings = config.Formatters.JsonFormatter.SerializerSettings;
 settings.TypeNameHandling = TypeNameHandling.All;
 settings.Formatting = Formatting.Indented;
 settings.ContractResolver = new CamelCasePropertyNamesContractResolver();
-`
+```
 
 |Methods|Parameters|
 |-------|----------|
