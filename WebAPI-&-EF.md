@@ -16,11 +16,19 @@
 
 | |Value|
 |---|---|
-|server|(localdb)|
+|server|(localdb)\mssqllocaldb|
 |database|_our-namespace_._our-dbcontext-subclass_|
 
-## Exercise 2
 ### Create the Place WebAPI controller with methods for the following:
+
+- Configure WebAPI to use camelCasing and typename handling:
+`
+// In App_Start/WebApiConfig.cs
+var settings = config.Formatters.JsonFormatter.SerializerSettings;
+settings.TypeNameHandling = TypeNameHandling.All;
+settings.Formatting = Formatting.Indented;
+settings.ContractResolver = new CamelCasePropertyNamesContractResolver();
+`
 
 |Methods|Parameters|
 |-------|----------|
@@ -37,7 +45,7 @@
 ```
 {
     "$type": "OneCircleWeb.DAL.Home, 1CircleWeb",
-    "lattitude": 59.917290,
+    "latitude": 59.917290,
     "longitude": 10.727012,
     "title": "Slottet",
     "whoLivesHere": "Harald and Sonja"
