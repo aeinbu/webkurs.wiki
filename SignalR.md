@@ -16,7 +16,7 @@
 2. Test in browser by navigating to ...???
 
 
-´´´
+```
 var reviews = $.connection.reviewsHub;
 
 reviews.client.reviewAdded = function(data) {
@@ -31,4 +31,4 @@ $.connection.hub.start().done(function() {
         PlaceId: 2
     });
 });
-´´´
+```
