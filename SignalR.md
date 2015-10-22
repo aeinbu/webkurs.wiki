@@ -16,3 +16,19 @@
 2. Test in browser by navigating to ...???
 
 
+´´´
+var reviews = $.connection.reviewsHub;
+
+reviews.client.reviewAdded = function(data) {
+    console.log(data);
+};
+
+$.connection.hub.start().done(function() {
+    reviews.server.addReview({
+        Id: 1,
+        Author: "Arjan",
+        Text: "Kult sted!",
+        PlaceId: 2
+    });
+});
+´´´
