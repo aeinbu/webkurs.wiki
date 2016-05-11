@@ -9,7 +9,7 @@
    - Override the toString method
    - Create a Location, write it to the console and test in node.js
 
-### Create types for Home, Sight, Shop. (They should be subtypes of Place)
+### Create types for Home, Business, Shop. (They should be subtypes of Place)
 
 |Type Name|Additional Properties|
 |---------|----------|
